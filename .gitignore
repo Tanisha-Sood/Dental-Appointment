@@ -1,0 +1,21 @@
+# secrets
+.env
+*.key
+
+# runtime data & logs
+logs/
+data/patients.csv
+data/working_hours.csv
+data/leaves.csv
+data/holidays.csv
+data/waitlist.csv
+data/notifications.csv
+data/.data.lock
+data/*.tmp
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
